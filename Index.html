@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Bitácora de Aprendizajes</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #ff7675;
+            --bg: #f8f9fa;
+            --text: #333;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--secondary);
+            transition: transform 0.2s;
+        }
+
+        .card.destacado {
+            border-left: 5px solid var(--accent);
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: var(--primary);
+            font-size: 1.3rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        .badge {
+            background-color: #e1f5fe;
+            color: #0288d1;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge.emprende {
+            background-color: #ffeaa7;
+            color: #d63031;
+        }
+
+        ol {
+            padding-left: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        ol li {
+            margin-bottom: 0.3rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            background-color: var(--primary);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Bitácora de Aprendizajes</h1>
+        <p>Un recorrido por mis nuevos conocimientos, desarrollo de aplicaciones y tecnología</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+
+            <div class="card destacado">
+                <span class="badge emprende">Emprendimiento / Proyecto</span>
+                <h2>Proyecto: Venta de Peluches</h2>
+                <p>Aprendizaje integral enfocado en la gestión de un negocio propio, abarcando desde la presentación de productos, control de inventario y estrategias de venta al público.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Teoría</span>
+                <h2>Salud Digital</h2>
+                <p>Introducción y fundamentos de la digitalización en el sector salud, optimizando la atención médica a través de la tecnología.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Herramientas</span>
+                <h2>Fusteria, Standards y ACC Guideline</h2>
+                <p>Exploración de nuevas aplicaciones de desarrollo y el cumplimiento de normativas esenciales bajo las guías de la ACC (American College of Cardiology).</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Automatización</span>
+                <h2>AUTOCODER CC</h2>
+                <p>Aprendizaje sobre generación automática de código y herramientas inteligentes para optimizar el flujo de trabajo en programación.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Audio / Mezcla</span>
+                <h2>Diseño con Mixboard</h2>
+                <p>Uso y experimentación con Mixboard para la creación, mezcla e interacción de elementos multimedia.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Intereses</span>
+                <h2>Google Stitch & El Placer de la Lectura</h2>
+                <p><strong>Google Stitch:</strong> Comprensión de esta herramienta tecnológica de Google para la integración y costura de datos o contenido multimedia.</p>
+                <p><strong>Mi gusto por la lectura:</strong> El desarrollo del hábito lector como pilar fundamental para adquirir ideas frescas y expandir la mente.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Lógica</span>
+                <h2>Minijuegos sobre Programación</h2>
+                <p>Desarrollo de la lógica y el pensamiento computacional mediante dinámicas interactivas y gamificación.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Proyecto App</span>
+                <h2>App de Tareas de Anticipación</h2>
+                <p>Diseño y elaboración de una aplicación enfocada en la organización, planificación previa y gestión del tiempo de forma anticipada.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Multimedia</span>
+                <h2>Tutoría de Video para Facebook</h2>
+                <p>Creación, edición o análisis de material audiovisual enfocado en guiar a usuarios dentro de la plataforma de Facebook.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Guía Rápida</span>
+                <h2>6 Pasos para Programar en Android Studio</h2>
+                <ol>
+                    <li>Configurar el entorno e instalar el SDK.</li>
+                    <li>Crear un nuevo proyecto y elegir la plantilla.</li>
+                    <li>Diseñar la interfaz de usuario en el archivo XML.</li>
+                    <li>Programar la lógica de la app en Java o Kotlin.</li>
+                    <li>Probar la aplicación en un emulador o dispositivo real.</li>
+                    <li>Optimizar el código y generar el archivo APK/AAB.</li>
+                </ol>
+            </div>
+
+            <div class="card">
+                <span class="badge">Proyecto App</span>
+                <h2>App de Catálogo de Películas</h2>
+                <p>Desarrollo de una interfaz que muestra una terna de tres películas seleccionadas, acompañadas de sus respectivas descripciones y sinopsis.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge">Diseño</span>
+                <h2>Tarjeta de Invitación de Graduación</h2>
+                <p>Maquetación y diseño personalizado de una invitación formal para celebrar la culminación de mis estudios.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>¡Espacio de aprendizaje continuo y evolución tecnológica!</p>
+    </footer>
+
+</body>
+  </html>
